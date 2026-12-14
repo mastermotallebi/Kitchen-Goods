@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F5F6F8"/>
+  <ellipse cx="200" cy="332" rx="105" ry="16" fill="#E2E4E9"/>
+  <!-- Motor Base -->
+  <path d="M132 238H268L278 318C278 324 272 328 264 328H136C128 328 122 324 122 318L132 238Z" fill="#27272A"/>
+  <rect x="136" y="250" width="128" height="20" rx="6" fill="#52525B"/>
+  <circle cx="200" cy="296" r="16" fill="#18181B" stroke="#A1A1AA" stroke-width="3"/>
+  <!-- Glass Pitcher -->
+  <path d="M136 96H264L254 236H146L136 96Z" fill="#FFFFFF" fill-opacity="0.88" stroke="#52525B" stroke-width="3"/>
+  <path d="M262 114H286C296 114 302 122 302 132V194C302 204 294 212 284 212H256" stroke="#27272A" stroke-width="10" stroke-linecap="round"/>
+  <!-- Lid & Blades -->
+  <rect x="130" y="76" width="140" height="22" rx="10" fill="#18181B"/>
+  <rect x="180" y="64" width="40" height="14" rx="5" fill="#3F3F46"/>
+  <path d="M168 214L200 198L232 214" stroke="#52525B" stroke-width="5" stroke-linecap="round"/>
+  <line x1="156" y1="120" x2="156" y2="210" stroke="#E4E4E7" stroke-width="5" stroke-linecap="round"/>
+</svg>

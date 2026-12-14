@@ -1,0 +1,8 @@
+{
+  "name": "کالای آشپزخانه اصفهان",
+  "description": "پیش‌نمایش فروشگاه اینترنتی کالای آشپزخانه اصفهان— فروش عمده و جزئی انواع لوازم آشپزخانه",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

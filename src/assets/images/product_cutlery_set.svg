@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F5F6F8"/>
+  <ellipse cx="200" cy="322" rx="125" ry="18" fill="#E2E4E9"/>
+  <!-- Fork -->
+  <g transform="translate(108, 68)">
+    <rect x="16" y="112" width="12" height="130" rx="6" fill="#3F3F46"/>
+    <rect x="18" y="88" width="8" height="32" fill="#A1A1AA"/>
+    <path d="M6 12C6 6 10 6 10 12V68C10 78 16 86 22 86C28 86 34 78 34 68V12C34 6 38 6 38 12V68C38 84 30 94 22 94C14 94 6 84 6 68V12Z" fill="#71717A"/>
+    <rect x="16" y="12" width="4" height="58" rx="2" fill="#71717A"/>
+    <rect x="24" y="12" width="4" height="58" rx="2" fill="#71717A"/>
+  </g>
+  <!-- Knife -->
+  <g transform="translate(178, 56)">
+    <rect x="16" y="132" width="14" height="122" rx="7" fill="#27272A"/>
+    <path d="M14 14C14 10 26 8 30 22C34 40 34 110 30 132H14V14Z" fill="#D4D4D8" stroke="#71717A" stroke-width="2"/>
+    <path d="M22 28V120" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- Spoon -->
+  <g transform="translate(248, 70)">
+    <rect x="17" y="112" width="12" height="128" rx="6" fill="#3F3F46"/>
+    <rect x="19" y="82" width="8" height="36" fill="#A1A1AA"/>
+    <ellipse cx="23" cy="48" rx="20" ry="36" fill="#D4D4D8" stroke="#71717A" stroke-width="2.5"/>
+    <ellipse cx="19" cy="42" rx="8" ry="18" fill="#F4F4F5"/>
+  </g>
+</svg>
